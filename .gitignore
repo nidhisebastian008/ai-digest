@@ -1,0 +1,16 @@
+# Whitelist: everything is ignored unless listed here, so generated output,
+# transcripts, logs and personal config can't be committed by accident.
+/*
+!/.gitignore
+!/README.md
+!/scripts/
+!/launchd/
+/scripts/*
+!/scripts/digest.sh
+!/scripts/fetch_sources.sh
+!/scripts/prompt_instructions.txt
+!/scripts/notify.py
+!/scripts/render_email.py
+!/scripts/send_email.py
+!/scripts/backfill_seen.py
+!/scripts/email.conf.example

@@ -1,0 +1,8 @@
+# Digest email delivery. The password is NOT here -- it's in the login keychain
+# under service "ai-digest-smtp", account = the FROM address below.
+TO=you@example.com
+FROM=you@example.com
+FROM_NAME=AI/ML Digest
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+KEYCHAIN_SERVICE=ai-digest-smtp
